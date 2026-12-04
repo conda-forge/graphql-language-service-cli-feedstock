@@ -1,5 +1,5 @@
 context:
-  version: 3.5.0
+  version: "5.0.0"
 
 package:
   name: graphql-language-service-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/graphql-language-service-cli/-/graphql-language-service-cli-${{ version }}.tgz
-  sha256: d6af30c436fdb52ef86c42fdd7ab2bf0c3371bb6fdfdc53ebe5b7dd054b9a59d
+  sha256: 0d2960f586d6e0c69afc49be9260cc7b04ab4284f126a4171f05227c0120bcc3
 
 build:
   number: 0
